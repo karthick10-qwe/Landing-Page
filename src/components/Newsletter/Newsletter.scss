@@ -1,0 +1,53 @@
+.newsletter-section {
+  padding: 80px 0;
+  background: #f8fafc;
+}
+
+.newsletter-card {
+  padding: 50px;
+  text-align: center;
+  border-radius: 20px !important;
+}
+
+.newsletter-title {
+  font-weight: 700 !important;
+  margin-bottom: 15px !important;
+  color: #0f172a;
+}
+
+.newsletter-subtitle {
+  max-width: 650px;
+  margin: 0 auto 30px auto !important;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.newsletter-form button {
+  min-width: 180px;
+  height: 56px;
+  background: #0f766e !important;
+}
+
+.newsletter-form button:hover {
+  background: #115e59 !important;
+}
+
+@media (max-width: 768px) {
+  .newsletter-card {
+    padding: 30px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form button {
+    width: 100%;
+  }
+}

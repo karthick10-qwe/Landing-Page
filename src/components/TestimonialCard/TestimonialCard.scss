@@ -1,0 +1,32 @@
+.testimonial-card {
+  height: 100%;
+
+  border-radius: 16px !important;
+
+  transition: all 0.3s ease !important;
+
+  &:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px
+      rgba(0, 0, 0, 0.12) !important;
+  }
+}
+
+.testimonial-name {
+  font-weight: 700 !important;
+
+  margin-bottom: 12px !important;
+
+  color: #0f172a;
+}
+
+.testimonial-rating {
+  margin-bottom: 16px;
+}
+
+.testimonial-review {
+  color: #64748b;
+
+  line-height: 1.8 !important;
+}

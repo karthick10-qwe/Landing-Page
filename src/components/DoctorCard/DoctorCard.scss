@@ -1,0 +1,48 @@
+.doctor-card {
+  height: 100%;
+
+  text-align: center;
+
+  border-radius: 16px !important;
+
+  transition: all 0.3s ease !important;
+
+  &:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px
+      rgba(0, 0, 0, 0.12) !important;
+  }
+}
+
+.doctor-image {
+  display: flex;
+
+  justify-content: center;
+
+  margin-bottom: 20px;
+}
+
+.doctor-avatar {
+  width: 120px !important;
+
+  height: 120px !important;
+}
+
+.doctor-name {
+  font-weight: 700 !important;
+
+  margin-bottom: 10px !important;
+}
+
+.doctor-specialization {
+  color: #0f766e;
+
+  margin-bottom: 10px !important;
+
+  font-weight: 600 !important;
+}
+
+.doctor-experience {
+  color: #64748b;
+}

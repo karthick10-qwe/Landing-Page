@@ -1,0 +1,90 @@
+.header {
+  background: #ffffff !important;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08) !important;
+}
+
+.header-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 80px !important;
+}
+
+/* Logo */
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  color: #0f766e;
+  font-size: 32px !important;
+}
+
+.logo {
+  font-weight: 700 !important;
+  color: #0f172a;
+}
+
+/* Navigation */
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 500;
+    transition: 0.3s;
+
+    &:hover {
+      color: #0f766e;
+    }
+  }
+}
+
+/* CTA Button */
+
+.header-btn {
+  background: #0f766e !important;
+  text-transform: none !important;
+  border-radius: 8px !important;
+  padding: 8px 20px !important;
+  font-weight: 600 !important;
+
+  &:hover {
+    background: #115e59 !important;
+  }
+}
+
+/* Dark Mode */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.theme-toggle {
+  color: inherit !important;
+}
+
+/* Mobile */
+
+@media (max-width: 900px) {
+  .menu {
+    display: none;
+  }
+
+  .logo {
+    font-size: 1.2rem !important;
+  }
+
+  .header-btn {
+    display: none !important;
+  }
+}

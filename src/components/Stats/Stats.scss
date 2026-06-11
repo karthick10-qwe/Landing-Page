@@ -1,0 +1,31 @@
+.stats-section {
+  padding: 80px 0;
+
+  background: #ffffff;
+}
+
+.stat-card {
+  padding: 30px;
+
+  text-align: center;
+
+  border-radius: 16px !important;
+
+  transition: 0.3s ease !important;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+}
+
+.stat-value {
+  color: #0f766e;
+
+  font-weight: 700 !important;
+
+  margin-bottom: 10px !important;
+}
+
+.stat-label {
+  color: #64748b;
+}

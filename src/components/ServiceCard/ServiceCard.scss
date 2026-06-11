@@ -1,0 +1,48 @@
+.service-card {
+  height: 100%;
+
+  border-radius: 16px !important;
+
+  transition: all 0.3s ease !important;
+
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px
+      rgba(0, 0, 0, 0.12) !important;
+  }
+}
+
+.service-icon {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 60px;
+
+  color: #0f766e;
+
+  margin-bottom: 20px;
+}
+
+.service-title {
+  text-align: center;
+
+  font-weight: 600 !important;
+
+  margin-bottom: 15px !important;
+
+  color: #0f172a;
+}
+
+.service-description {
+  text-align: center;
+
+  line-height: 1.8 !important;
+
+  color: #64748b;
+}

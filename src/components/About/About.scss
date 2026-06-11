@@ -1,0 +1,41 @@
+.about-section {
+  padding: 100px 0;
+
+  background: #ffffff;
+}
+
+.about-card {
+  padding: 50px;
+
+  text-align: center;
+
+  border-radius: 20px !important;
+}
+
+.about-title {
+  color: #0f172a;
+
+  font-weight: 700 !important;
+
+  margin-bottom: 20px !important;
+}
+
+.about-description {
+  color: #64748b;
+
+  line-height: 1.8 !important;
+
+  max-width: 900px;
+
+  margin: 0 auto !important;
+}
+
+@media (max-width: 768px) {
+  .about-card {
+    padding: 30px;
+  }
+
+  .about-title {
+    font-size: 2rem !important;
+  }
+}

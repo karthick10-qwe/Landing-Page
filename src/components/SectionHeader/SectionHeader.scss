@@ -1,0 +1,27 @@
+.section-header {
+  text-align: center;
+
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-weight: 700 !important;
+
+  margin-bottom: 12px !important;
+
+  color: #0f172a;
+}
+
+.section-subtitle {
+  color: #64748b;
+
+  max-width: 600px;
+
+  margin: 0 auto !important;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem !important;
+  }
+}

@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+section {
+  overflow: hidden;
+}
+
+/* =========================
+   LIGHT THEME
+========================= */
+
+.light-theme {
+  background: #ffffff;
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+/* =========================
+   DARK THEME
+========================= */
+
+.dark-theme {
+  background: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+}
+
+/* Sections */
+
+.dark-theme .hero,
+.dark-theme .about-section,
+.dark-theme .stats-section,
+.dark-theme .services-section,
+.dark-theme .doctors-section,
+.dark-theme .testimonial-section,
+.dark-theme .faq-section,
+.dark-theme .contact-section {
+  background: #0f172a !important;
+  color: #ffffff !important;
+}
+
+/* Cards */
+
+.dark-theme .MuiPaper-root,
+.dark-theme .MuiCard-root {
+  background: #1e293b !important;
+  color: #ffffff !important;
+}
+
+/* Headings */
+
+.dark-theme .hero-title,
+.dark-theme .about-title,
+.dark-theme .section-title,
+.dark-theme .doctor-name,
+.dark-theme .service-title,
+.dark-theme .testimonial-name,
+.dark-theme .contact-title {
+  color: #ffffff !important;
+}
+
+/* Paragraphs */
+
+.dark-theme .hero-subtitle,
+.dark-theme .about-description,
+.dark-theme .section-subtitle,
+.dark-theme .doctor-experience,
+.dark-theme .service-description,
+.dark-theme .testimonial-review {
+  color: #cbd5e1 !important;
+}
+
+/* Header */
+
+.dark-theme .header {
+  background: #1e293b !important;
+}
+
+.dark-theme .logo {
+  color: #ffffff !important;
+}
+
+.dark-theme .menu a {
+  color: #ffffff !important;
+}
+
+.dark-theme .menu a:hover {
+  color: #14b8a6 !important;
+}
+
+/* Contact Form */
+
+.dark-theme .MuiInputBase-root {
+  color: #ffffff !important;
+}
+
+.dark-theme .MuiInputLabel-root {
+  color: #cbd5e1 !important;
+}
+
+.dark-theme .MuiOutlinedInput-notchedOutline {
+  border-color: #475569 !important;
+}
+
+.dark-theme .MuiTypography-root {
+  color: inherit;
+}
+
+/* FAQ */
+
+.dark-theme .MuiAccordion-root {
+  background: #1e293b !important;
+  color: #ffffff !important;
+}
+
+/* Icons */
+
+.dark-theme .MuiSvgIcon-root {
+  color: #ffffff;
+}

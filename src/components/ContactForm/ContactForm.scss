@@ -1,0 +1,90 @@
+.contact-section {
+  padding: 100px 0;
+  background: #f8fafc;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contact-title {
+  font-weight: 700 !important;
+  margin-bottom: 10px !important;
+  color: #0f172a;
+}
+
+.contact-subtitle {
+  color: #64748b;
+}
+
+.contact-content {
+  padding-right: 20px;
+}
+
+.contact-content h5 {
+  margin-bottom: 25px !important;
+  color: #0f172a;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: #475569;
+}
+
+.info-item svg {
+  color: #0f766e;
+  font-size: 24px;
+}
+
+.contact-card {
+  padding: 30px;
+  border-radius: 16px !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08) !important;
+}
+
+.contact-card .MuiTextField-root {
+  width: 100%;
+}
+
+.send-btn {
+  background: #0f766e !important;
+  color: white !important;
+  height: 52px;
+  border-radius: 8px !important;
+  text-transform: none !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+.send-btn:hover {
+  background: #115e59 !important;
+}
+
+@media (max-width: 900px) {
+  .contact-content {
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+
+  .contact-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 70px 0;
+  }
+
+  .contact-title {
+    font-size: 2rem !important;
+  }
+
+  .contact-card {
+    padding: 20px;
+  }
+}
