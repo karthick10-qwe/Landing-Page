@@ -2,20 +2,25 @@ import "./ContactForm.scss";
 
 import { Formik } from "formik";
 
-import { Container,Grid,TextField,MenuItem,Button,Typography,Paper } from "@mui/material";
-
-import { Phone,Email,LocationOn } from "@mui/icons-material";
+import {
+  Container,
+  Grid,
+  TextField,
+  MenuItem,
+  Button,
+  Typography,
+  Paper,
+} from "@mui/material";
 
 import { contactValidationSchema } from "../../utils/validation";
 
-const ContactForm = ({ footerData }) => {
+const ContactForm = () => {
   return (
     <section
       className="contact-section"
       id="contact"
     >
       <Container maxWidth="lg">
-
         <div className="section-heading">
           <Typography
             variant="h3"
@@ -31,43 +36,9 @@ const ContactForm = ({ footerData }) => {
           </Typography>
         </div>
 
-        <Grid container spacing={5}>
-
-          {/* Contact Information */}
-
-          <Grid item xs={12} md={4}>
-            <div className="contact-content">
-
-              <Typography
-                variant="h5"
-                gutterBottom
-              >
-                Contact Information
-              </Typography>
-
-              <div className="info-item">
-                <Phone />
-                <span>{footerData?.phone}</span>
-              </div>
-
-              <div className="info-item">
-                <Email />
-                <span>{footerData?.email}</span>
-              </div>
-
-              <div className="info-item">
-                <LocationOn />
-                <span>{footerData?.address}</span>
-              </div>
-
-            </div>
-          </Grid>
-
-          {/* Contact Form */}
-
-          <Grid item xs={12} md={8}>
+        <Grid container justifyContent="center">
+          <Grid item xs={12}>
             <Paper className="contact-card">
-
               <Formik
                 initialValues={{
                   fullName: "",
@@ -103,12 +74,10 @@ const ContactForm = ({ footerData }) => {
                   handleSubmit,
                 }) => (
                   <form onSubmit={handleSubmit}>
-
                     <Grid
                       container
                       spacing={3}
                     >
-
                       <Grid item xs={12} md={6}>
                         <TextField
                           fullWidth
@@ -133,6 +102,7 @@ const ContactForm = ({ footerData }) => {
                         <TextField
                           fullWidth
                           required
+                          type="email"
                           label="Email"
                           name="email"
                           value={values.email}
@@ -153,6 +123,7 @@ const ContactForm = ({ footerData }) => {
                         <TextField
                           fullWidth
                           required
+                          type="tel"
                           label="Phone"
                           name="phone"
                           value={values.phone}
@@ -256,18 +227,13 @@ const ContactForm = ({ footerData }) => {
                           Send Message
                         </Button>
                       </Grid>
-
                     </Grid>
-
                   </form>
                 )}
               </Formik>
-
             </Paper>
           </Grid>
-
         </Grid>
-
       </Container>
     </section>
   );
